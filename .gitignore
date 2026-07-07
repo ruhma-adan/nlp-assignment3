@@ -1,0 +1,6 @@
+bert-base-uncased/
+saved_bert_model/
+results/
+logs/
+__pycache__/
+*.pyc
